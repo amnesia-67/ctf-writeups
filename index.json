@@ -3,7 +3,7 @@
   "repo": "amnesia-67/ctf-writeups",
   "branch": "main",
   "site": "https://www.anishsubash.xyz/ctfs/",
-  "count": 1,
+  "count": 9,
   "writeups": [
     {
       "slug": "lakectf-2026/the-lost-banana",
@@ -21,6 +21,106 @@
         "modular-inverse"
       ],
       "summary": "A 25-character Befunge-93 flag checker that rewrites its own multiplier mid-run. Map the g/p cells, then invert both mod-95 passes."
+    },
+    {
+      "slug": "h4ckc0n-2026/the-vault-protocol",
+      "path": "writeups/h4ckc0n-2026/the-vault-protocol/README.md",
+      "title": "The Vault Protocol",
+      "ctf": "h4ckc0n 2026",
+      "category": "rev",
+      "difficulty": "",
+      "points": "",
+      "date": "2026-11-14",
+      "tags": [],
+      "summary": "Currently being filled in."
+    },
+    {
+      "slug": "spooky-ctf-2026/cleithrophobia",
+      "path": "writeups/spooky-ctf-2026/cleithrophobia/README.md",
+      "title": "Cleithrophobia",
+      "ctf": "Spooky CTF 2026",
+      "category": "forensics",
+      "difficulty": "",
+      "points": "",
+      "date": "2026-11-06",
+      "tags": [],
+      "summary": "Currently being filled in."
+    },
+    {
+      "slug": "spooky-ctf-2026/cyberphobia",
+      "path": "writeups/spooky-ctf-2026/cyberphobia/README.md",
+      "title": "Cyberphobia",
+      "ctf": "Spooky CTF 2026",
+      "category": "pwn",
+      "difficulty": "",
+      "points": "",
+      "date": "2026-11-06",
+      "tags": [],
+      "summary": "Currently being filled in."
+    },
+    {
+      "slug": "spooky-ctf-2026/eisoptrophobia",
+      "path": "writeups/spooky-ctf-2026/eisoptrophobia/README.md",
+      "title": "Eisoptrophobia",
+      "ctf": "Spooky CTF 2026",
+      "category": "forensics",
+      "difficulty": "",
+      "points": "",
+      "date": "2026-11-06",
+      "tags": [],
+      "summary": "Currently being filled in."
+    },
+    {
+      "slug": "spooky-ctf-2026/frankenstein",
+      "path": "writeups/spooky-ctf-2026/frankenstein/README.md",
+      "title": "Frankenstein",
+      "ctf": "Spooky CTF 2026",
+      "category": "rev",
+      "difficulty": "",
+      "points": "",
+      "date": "2026-11-06",
+      "tags": [],
+      "summary": "Currently being filled in."
+    },
+    {
+      "slug": "spooky-ctf-2026/phasmophobia",
+      "path": "writeups/spooky-ctf-2026/phasmophobia/README.md",
+      "title": "Phasmophobia",
+      "ctf": "Spooky CTF 2026",
+      "category": "forensics",
+      "difficulty": "",
+      "points": "",
+      "date": "2026-11-06",
+      "tags": [],
+      "summary": "Currently being filled in."
+    },
+    {
+      "slug": "spooky-ctf-2026/trypophobia",
+      "path": "writeups/spooky-ctf-2026/trypophobia/README.md",
+      "title": "Trypophobia",
+      "ctf": "Spooky CTF 2026",
+      "category": "pwn",
+      "difficulty": "",
+      "points": "",
+      "date": "2026-11-06",
+      "tags": [],
+      "summary": "Currently being filled in."
+    },
+    {
+      "slug": "sunshinectf-2026/total-recall",
+      "path": "writeups/sunshinectf-2026/total-recall/README.md",
+      "title": "Total Recall",
+      "ctf": "SunshineCTF 2026",
+      "category": "pwn",
+      "difficulty": "",
+      "points": "",
+      "date": "2026-09-26",
+      "tags": [
+        "buffer-overflow",
+        "stack-leak",
+        "rop"
+      ],
+      "summary": "A tiny binary with a stack overflow. Looked like ret2shellcode until the stack turned out to be non-executable, so it's a stack leak and a ROP chain."
     }
   ]
 }
