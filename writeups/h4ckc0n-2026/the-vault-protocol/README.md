@@ -9,4 +9,6 @@ summary: Currently being filled in.
 
 # The Vault Protocol
 
+**[Zero AI use]**
+
 > **Currently being filled in.**

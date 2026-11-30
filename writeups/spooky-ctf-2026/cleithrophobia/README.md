@@ -9,6 +9,8 @@ summary: Currently being filled in.
 
 # Cleithrophobia
 
+**[Zero AI use]**
+
 > **Currently being filled in.**
 
 Solved with DrDallas.

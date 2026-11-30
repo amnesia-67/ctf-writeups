@@ -9,4 +9,6 @@ summary: Currently being filled in.
 
 # Eisoptrophobia
 
+**[Zero AI use]**
+
 > **Currently being filled in.**

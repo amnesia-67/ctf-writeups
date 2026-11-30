@@ -9,6 +9,8 @@ summary: A tiny binary with a stack overflow. Looked like ret2shellcode until th
 
 # Total Recall
 
+**[Zero AI use]**
+
 > Can you recall how to get out of this one?
 >
 > `nc chal.sunshinectf.games 26003`

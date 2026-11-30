@@ -11,6 +11,8 @@ summary: One-line TL;DR of the bug and how it fell.
 
 # Challenge Name
 
+**[Zero AI use]**
+
 > **Description:** paste the challenge prompt here.
 >
 > **Files:** `chall`, `libc.so.6` · **Remote:** `nc chall.example.com 1337`

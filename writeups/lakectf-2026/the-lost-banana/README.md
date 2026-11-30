@@ -9,6 +9,8 @@ summary: A 25-character Befunge-93 flag checker that rewrites its own multiplier
 
 # The Lost Banana
 
+**[Zero AI use]**
+
 **Challenge:** Rev / The Lost Banana  
 **Author:** amnesia (Shellphish)
 

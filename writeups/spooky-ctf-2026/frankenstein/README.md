@@ -9,4 +9,6 @@ summary: Currently being filled in.
 
 # Frankenstein
 
+**[Zero AI use]**
+
 > **Currently being filled in.**
