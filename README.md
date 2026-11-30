@@ -9,7 +9,11 @@ This repo *is* the source. The site renders these exact Markdown files, so GitHu
 ## Writeups
 
 <!-- writeups:start -->
-_No writeups yet. First drops incoming._
+### LakeCTF 2026
+
+| Challenge | Category | Difficulty | Points | Date | |
+|---|---|---|---|---|---|
+| [The Lost Banana](writeups/lakectf-2026/the-lost-banana) | `rev` | — | — | 2026-11-27 | [site ↗](https://www.anishsubash.xyz/ctfs/writeup.html?w=lakectf-2026/the-lost-banana) |
 <!-- writeups:end -->
 
 ## Adding a writeup

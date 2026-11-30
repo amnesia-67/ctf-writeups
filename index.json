@@ -3,6 +3,24 @@
   "repo": "amnesia-67/ctf-writeups",
   "branch": "main",
   "site": "https://www.anishsubash.xyz/ctfs/",
-  "count": 0,
-  "writeups": []
+  "count": 1,
+  "writeups": [
+    {
+      "slug": "lakectf-2026/the-lost-banana",
+      "path": "writeups/lakectf-2026/the-lost-banana/README.md",
+      "title": "The Lost Banana",
+      "ctf": "LakeCTF 2026",
+      "category": "rev",
+      "difficulty": "",
+      "points": "",
+      "date": "2026-11-27",
+      "tags": [
+        "befunge-93",
+        "esolang",
+        "flag-checker",
+        "modular-inverse"
+      ],
+      "summary": "A 25-character Befunge-93 flag checker that rewrites its own multiplier mid-run. Map the g/p cells, then invert both mod-95 passes."
+    }
+  ]
 }
